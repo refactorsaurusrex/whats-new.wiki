@@ -1,5 +1,3 @@
-# FAQ
-
 ##### What does the `-CurrentBranchOnly` parameter do for the `Add-XXXVersionTag` functions?
 By default, the `Add-XXXVersionTag` functions will search across _all_ branches for the most recent version tag and use _that_ as the basis for the next version. However, if you provide the `-CurrentBranchOnly` switch, the function will only search the lineage of the current branch for the most recent tag. The former is preferable if you want versions to span the entire repository; the latter is preferable if you want versions restricted to particular branches. 
 
