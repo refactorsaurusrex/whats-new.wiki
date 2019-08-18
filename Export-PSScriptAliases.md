@@ -60,5 +60,5 @@ The PowerShell script file from which to extract all function names.
 
 ## RELATED LINKS
 
-[Online help.](https://github.com/refactorsaurusrex/whats-new/wiki/Cmdlet-and-Function-Overview#export-psscriptaliases)
+[Export-PSScriptAliases](https://github.com/refactorsaurusrex/whats-new/wiki/Export-PSScriptAliases)
 

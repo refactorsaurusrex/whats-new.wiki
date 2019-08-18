@@ -53,5 +53,5 @@ Accept wildcard characters: False
 
 ## RELATED LINKS
 
-[https://github.com/refactorsaurusrex/whats-new/wiki/Cmdlet-and-Function-Overview#open-solution](https://github.com/refactorsaurusrex/whats-new/wiki/Cmdlet-and-Function-Overview#open-solution)
+[Open-Solution](https://github.com/refactorsaurusrex/whats-new/wiki/Open-Solution)
 

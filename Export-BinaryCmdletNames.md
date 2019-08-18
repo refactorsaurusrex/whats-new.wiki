@@ -68,5 +68,5 @@ The PSModuleInfo from which to extract cmdlet names
 
 ## RELATED LINKS
 
-[Online help.](https://github.com/refactorsaurusrex/whats-new/wiki/Cmdlet-and-Function-Overview#export-binarycmdletnames)
+[Export-BinaryCmdletNames](https://github.com/refactorsaurusrex/whats-new/wiki/Export-BinaryCmdletNames)
 

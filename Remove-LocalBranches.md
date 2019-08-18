@@ -52,5 +52,5 @@ Accept wildcard characters: False
 
 ## RELATED LINKS
 
-[https://github.com/refactorsaurusrex/whats-new/wiki/Cmdlet-and-Function-Overview#remove-localbranches](https://github.com/refactorsaurusrex/whats-new/wiki/Cmdlet-and-Function-Overview#remove-localbranches)
+[Remove-LocalBranches](https://github.com/refactorsaurusrex/whats-new/wiki/Remove-LocalBranches)
 
