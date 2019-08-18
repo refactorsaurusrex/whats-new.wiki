@@ -1,8 +1,8 @@
----
+```
 external help file: WhatsNew.dll-Help.xml
 Module Name: WhatsNew
 schema: 2.0.0
----
+```
 
 # Export-PSScriptAliases
 
