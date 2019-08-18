@@ -16,20 +16,20 @@ WhatsNew comes with extensive local help documentation. Run `help <cmd_name>` to
 
 ## List of All Available Commands
 
-- [Add-MajorVersionTag](https://github.com/refactorsaurusrex/whats-new/Add-MajorVersionTag)
-- [Add-MinorVersionTag](https://github.com/refactorsaurusrex/whats-new/Add-MinorVersionTag)
-- [Add-PatchVersionTag](https://github.com/refactorsaurusrex/whats-new/Add-PatchVersionTag)
-- [Export-BinaryCmdletAliases](https://github.com/refactorsaurusrex/whats-new/Export-BinaryCmdletAliases)
-- [Export-BinaryCmdletNames](https://github.com/refactorsaurusrex/whats-new/Export-BinaryCmdletNames)
-- [Export-PSScriptAliases](https://github.com/refactorsaurusrex/whats-new/Export-PSScriptAliases)
-- [Export-PSScriptFunctionNames](https://github.com/refactorsaurusrex/whats-new/Export-PSScriptFunctionNames)
-- [New-MarkdownTableOfContents](https://github.com/refactorsaurusrex/whats-new/New-MarkdownTableOfContents)
-- [New-VersionTag](https://github.com/refactorsaurusrex/whats-new/New-VersionTag)
-- [Open-Solution](https://github.com/refactorsaurusrex/whats-new/Open-Solution)
-- [Remove-LocalBranches](https://github.com/refactorsaurusrex/whats-new/Remove-LocalBranches)
-- [Remove-ModuleManifestComments](https://github.com/refactorsaurusrex/whats-new/Remove-ModuleManifestComments)
-- [Switch-CodeFenceToYamlFrontMatter](https://github.com/refactorsaurusrex/whats-new/Switch-CodeFenceToYamlFrontMatter)
-- [Switch-YamlFrontMatterToCodeFence](https://github.com/refactorsaurusrex/whats-new/Switch-YamlFrontMatterToCodeFence)
+- [Add-MajorVersionTag](https://github.com/refactorsaurusrex/whats-new/wiki/Add-MajorVersionTag)
+- [Add-MinorVersionTag](https://github.com/refactorsaurusrex/whats-new/wiki/Add-MinorVersionTag)
+- [Add-PatchVersionTag](https://github.com/refactorsaurusrex/whats-new/wiki/Add-PatchVersionTag)
+- [Export-BinaryCmdletAliases](https://github.com/refactorsaurusrex/whats-new/wiki/Export-BinaryCmdletAliases)
+- [Export-BinaryCmdletNames](https://github.com/refactorsaurusrex/whats-new/wiki/Export-BinaryCmdletNames)
+- [Export-PSScriptAliases](https://github.com/refactorsaurusrex/whats-new/wiki/Export-PSScriptAliases)
+- [Export-PSScriptFunctionNames](https://github.com/refactorsaurusrex/whats-new/wiki/Export-PSScriptFunctionNames)
+- [New-MarkdownTableOfContents](https://github.com/refactorsaurusrex/whats-new/wiki/New-MarkdownTableOfContents)
+- [New-VersionTag](https://github.com/refactorsaurusrex/whats-new/wiki/New-VersionTag)
+- [Open-Solution](https://github.com/refactorsaurusrex/whats-new/wiki/Open-Solution)
+- [Remove-LocalBranches](https://github.com/refactorsaurusrex/whats-new/wiki/Remove-LocalBranches)
+- [Remove-ModuleManifestComments](https://github.com/refactorsaurusrex/whats-new/wiki/Remove-ModuleManifestComments)
+- [Switch-CodeFenceToYamlFrontMatter](https://github.com/refactorsaurusrex/whats-new/wiki/Switch-CodeFenceToYamlFrontMatter)
+- [Switch-YamlFrontMatterToCodeFence](https://github.com/refactorsaurusrex/whats-new/wiki/Switch-YamlFrontMatterToCodeFence)
 
 ## FAQ
 
