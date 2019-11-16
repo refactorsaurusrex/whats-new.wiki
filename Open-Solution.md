@@ -12,7 +12,7 @@ Finds the first `.sln` file contained in the current directory at any level and 
 ## SYNTAX
 
 ```
-Open-Solution [[-RootDirectory] <String>]
+Open-Solution [[-RootDirectory] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -39,11 +39,14 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: 0
 Default value: $PWD
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 

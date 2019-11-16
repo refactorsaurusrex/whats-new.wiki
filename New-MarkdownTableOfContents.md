@@ -13,7 +13,7 @@ Creates a table of contents for a collection of markdown files, specifically for
 ## SYNTAX
 
 ```
-New-MarkdownTableOfContents [-Path] <String> [-Filter] <String> [-BaseUrl] <Uri> [[-ListType] <String>]
+New-MarkdownTableOfContents [-Path] <String> [-Filter] <String> [-BaseUrl] <String> [[-ListType] <String>]
  [<CommonParameters>]
 ```
 
@@ -71,7 +71,7 @@ Accept wildcard characters: False
 The url which should be prepended to the file name to create valid URLs for each table of contents item.
 
 ```yaml
-Type: Uri
+Type: String
 Parameter Sets: (All)
 Aliases:
 

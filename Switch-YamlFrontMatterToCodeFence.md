@@ -13,7 +13,7 @@ Converts yaml front matter to a markdown code fence.
 ## SYNTAX
 
 ```
-Switch-YamlFrontMatterToCodeFence [-Path] <String> [<CommonParameters>]
+Switch-YamlFrontMatterToCodeFence [-Path] <String> [-NoConfirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
