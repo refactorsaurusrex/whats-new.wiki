@@ -23,6 +23,7 @@ WhatsNew comes with extensive local help documentation. Run `help <cmd_name>` to
 - [Export-BinaryCmdletNames](https://github.com/refactorsaurusrex/whats-new/wiki/Export-BinaryCmdletNames)
 - [Export-PSScriptAliases](https://github.com/refactorsaurusrex/whats-new/wiki/Export-PSScriptAliases)
 - [Export-PSScriptFunctionNames](https://github.com/refactorsaurusrex/whats-new/wiki/Export-PSScriptFunctionNames)
+- [Get-MicrosoftDesktopWallpaper](https://github.com/refactorsaurusrex/whats-new/wiki/Get-MicrosoftDesktopWallpaper)
 - [New-MarkdownTableOfContents](https://github.com/refactorsaurusrex/whats-new/wiki/New-MarkdownTableOfContents)
 - [New-VersionTag](https://github.com/refactorsaurusrex/whats-new/wiki/New-VersionTag)
 - [Open-Solution](https://github.com/refactorsaurusrex/whats-new/wiki/Open-Solution)
