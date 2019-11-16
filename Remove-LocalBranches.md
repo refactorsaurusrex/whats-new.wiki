@@ -1,8 +1,8 @@
-```
+---
 external help file: RemoveLocalBranches-help.xml
 Module Name: WhatsNew
 schema: 2.0.0
-```
+---
 
 # Remove-LocalBranches
 

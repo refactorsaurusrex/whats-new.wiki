@@ -1,9 +1,9 @@
-```
+---
 external help file: GitVersioning-help.xml
 Module Name: WhatsNew
 online version: https://github.com/refactorsaurusrex/whats-new/wiki/Cmdlet-and-Function-Overview#add-minorversiontag
 schema: 2.0.0
-```
+---
 
 # Add-MinorVersionTag
 

@@ -1,8 +1,8 @@
-```
+---
 external help file: OpenSolution-help.xml
 Module Name: WhatsNew
 schema: 2.0.0
-```
+---
 
 # Open-Solution
 

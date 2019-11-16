@@ -1,8 +1,8 @@
-```
+---
 external help file: RemoveModuleManifestComments-help.xml
 Module Name: WhatsNew
 schema: 2.0.0
-```
+---
 
 # Remove-ModuleManifestComments
 
