@@ -1,9 +1,9 @@
----
+```
 external help file: WhatsNew.dll-Help.xml
 Module Name: WhatsNew
 online version: https://github.com/refactorsaurusrex/whats-new/wiki/Export-PSScriptFunctionNames
 schema: 2.0.0
----
+```
 
 # Get-MicrosoftDesktopWallpaper
 
