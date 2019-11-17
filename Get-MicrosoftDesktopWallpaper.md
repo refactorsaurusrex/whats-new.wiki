@@ -1,9 +1,8 @@
-```
+---
 external help file: WhatsNew.dll-Help.xml
 Module Name: WhatsNew
-online version: https://github.com/refactorsaurusrex/whats-new/wiki/Export-PSScriptFunctionNames
 schema: 2.0.0
-```
+---
 
 # Get-MicrosoftDesktopWallpaper
 
@@ -13,7 +12,10 @@ Downloads [Microsoft desktop wallpaper images](https://support.microsoft.com/en-
 ## SYNTAX
 
 ```
-Get-MicrosoftDesktopWallpaper -OutDirectory <String> -Categories <String[]> [<CommonParameters>]
+Get-MicrosoftDesktopWallpaper 
+  -OutDirectory <String> 
+  -Categories <String[]> 
+  [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,8 +26,8 @@ Bulk downloads [Microsoft desktop wallpaper images](https://support.microsoft.co
 ### Example 1
 ```powershell
 PS C:\> Get-MicrosoftDesktopWallpaper 
-	-OutDirectory 'C:\Users\Me\Images\Wallpaper' 
-	-Categories Animals,NaturalWonders,Panoramic,PlacesAndLandscapes
+  -OutDirectory 'C:\Users\Me\Images\Wallpaper' 
+  -Categories Animals,NaturalWonders,Panoramic,PlacesAndLandscapes
 ```
 
 Downloads wallpaper images from the `Animals`, `NaturalWonders`, `Panoramic`, and `PlacesAndLandscapes` categories to `C:\Users\Me\Images\Wallpaper`.

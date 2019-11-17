@@ -12,7 +12,11 @@ Removes comments from module manifest files.
 ## SYNTAX
 
 ```
-Remove-ModuleManifestComments [-ManifestPath] <String> [-NoConfirm] [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-ModuleManifestComments 
+  [-ManifestPath] <String> 
+  [-NoConfirm] 
+  [-Confirm] 
+  [<CommonParameters>]
 ```
 
 ## DESCRIPTION
